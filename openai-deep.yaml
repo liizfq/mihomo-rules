@@ -50,8 +50,6 @@ rules:
 - DOMAIN,workos.imgix.net
 - DOMAIN,challenges.cloudflare.com
 - DOMAIN,js.stripe.com
-- DOMAIN-SUFFIX,intercom.io
-- DOMAIN-SUFFIX,intercomcdn.com
 - DOMAIN-KEYWORD,openai
 - DOMAIN-KEYWORD,chatgpt
 - DOMAIN-KEYWORD,codex
